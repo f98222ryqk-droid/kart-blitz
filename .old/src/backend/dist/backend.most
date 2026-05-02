@@ -1,0 +1,20 @@
+// Version: 1.0.0
+type Nat__490723111 = Nat__920180692;
+type Nat__920180692 = Nat;
+type RaceResult__40447786 =
+  {
+    character : Text;
+    lapTimes : [Nat];
+    nickname : Text;
+    placement : Nat;
+    timestamp : Int;
+    totalTimeMs : Nat
+  };
+actor {
+  stable raceResults :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?RaceResult__40447786]];
+      var elementIndex : Nat__490723111
+    }
+};

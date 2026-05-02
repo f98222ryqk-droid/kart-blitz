@@ -1,0 +1,24 @@
+{
+  "overview": "A fast-paced 3D Mario Kart-style racing game where you pick a character and race against AI opponents on a fun track, collect power-ups, and compete for the top spot on the global leaderboard.",
+  "features": [
+    "Character selection with unique speed/handling stats",
+    "3D race track with React Three Fiber",
+    "Keyboard-controlled kart with drift mechanics",
+    "3 AI opponents with waypoint pathfinding",
+    "Power-ups: Speed Boost, Shield, Banana",
+    "3-lap race system with countdown and live HUD",
+    "Post-race leaderboard stored on backend",
+    "Top 10 all-time fastest times displayed after each race"
+  ],
+  "category": "game",
+  "tags": [
+    "game",
+    "racing",
+    "3d",
+    "mario-kart",
+    "react-three-fiber",
+    "multiplayer",
+    "leaderboard"
+  ],
+  "last_updated": "2026-05-02T20:33:54.729Z"
+}

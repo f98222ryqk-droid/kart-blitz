@@ -1,0 +1,12 @@
+type LeaderboardEntry = 
+ record {
+   character: text;
+   nickname: text;
+   timestamp: int;
+   totalTimeMs: nat;
+ };
+service : {
+  getLeaderboard: () -> (vec LeaderboardEntry) query;
+  submitRaceResult: (nickname: text, character: text, totalTimeMs: nat,
+   lapTimes: vec nat, placement: nat) -> ();
+}
